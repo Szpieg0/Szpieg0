@@ -18,9 +18,10 @@
 - 🧪 Beta-testing iOS apps **Cachly** and **qRemote**: bug reports, UI/UX ideas and feature proposals
 - 🌍 Open-source and open-data contributor: **OpenStreetMap**, **Wikipedia** (and other Wikimedia projects), **MusicBrainz**, **Internet Archive**, plus Polish translations for apps
 - 🐧 I love **Linux**: Debian on my servers, Ubuntu and Linux Mint on my laptops
+- For everyday work I use Mac Mini and latest MacOS beta;)
 - 🔌 I write **C for Arduino** and simple scripts in **Python**
 - 🌱 Next on my list: **object-oriented Python (classes)** and **C++**
-- 🖨️ I design parametric models and enclosures in **Autodesk Fusion** and print them on a **Bambu Lab A1 mini**
+- 🖨️ I design parametric models and enclosures in **Autodesk Fusion** and print them on a **Bambu Lab**
 - 🗄️ I run a small **homelab**: two Debian-based servers (a NAS with OpenMediaVault + Docker, and a gateway with Pi-hole + Unbound)
 - 🔐 I prefer **open-source, privacy-respecting and self-hosted** software
 - 🧠 I like to understand how things work under the hood instead of treating tech as a black box
@@ -60,7 +61,6 @@
   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/Fusion-F5A623?style=for-the-badge&logo=autodesk&logoColor=white" alt="Autodesk Fusion" />
-  <img src="https://img.shields.io/badge/Bambu_Lab_A1_mini-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Bambu Lab" />
   <img src="https://img.shields.io/badge/Adobe_CC-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white" alt="Adobe CC" />
 </p>
 
