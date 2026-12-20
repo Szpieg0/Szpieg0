@@ -1,26 +1,23 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=90&lines=Dominik+Powirski;Szpieg0" alt="Dominik Powirski — Szpieg0" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=50&lines=Dominik+Powirski" alt="Dominik Powirski — Szpieg0" />
 
 <p>
   <img src="https://img.shields.io/badge/📍_Warsaw,_Poland-1a1b27?style=flat-square" alt="Warsaw, Poland" />
-  <img src="https://komarev.com/ghpvc/?username=Szpieg0&label=Profile+views&color=00d9ff&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Szpieg0?label=Followers&style=flat-square&color=00d9ff" alt="Followers" />
-</p>
+
 
 </div>
 
----
 
 ## 🙋‍♂️ About me
 
 - 🤖 Currently co-building **Tabor** and **FlacCompagnon** together with **Claude**
 - 🧪 Beta-testing iOS apps **Cachly** and **qRemote**: bug reports, UI/UX ideas and feature proposals
 - 🌍 Open-source and open-data contributor: **OpenStreetMap**, **Wikipedia** (and other Wikimedia projects), **MusicBrainz**, **Internet Archive**, plus Polish translations for apps
-- 🐧 I love **Linux**: Debian on my servers, Ubuntu and Linux Mint on my laptops
-- For everyday work I use Mac Mini and latest MacOS beta;)
-- 🔌 I write **C for Arduino** and simple scripts in **Python**
-- 🌱 Next on my list: **object-oriented Python (classes)** and **C++**
+- 🐧 I love **Linux**: Debian on my servers, Ubuntu and Linux Mint on my old laptops
+- 🖥️ For everyday work I use Mac Mini and latest MacOS beta;)
+- 🔌 For fun I write **C for Arduino** and simple scripts in **Python**
+- 🌱 Next on my learning list: **object-oriented Python** and **C++**
 - 🖨️ I design parametric models and enclosures in **Autodesk Fusion** and print them on a **Bambu Lab**
 - 🗄️ I run a small **homelab**: two Debian-based servers (a NAS with OpenMediaVault + Docker, and a gateway with Pi-hole + Unbound)
 - 🔐 I prefer **open-source, privacy-respecting and self-hosted** software
@@ -33,15 +30,16 @@
 **Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,arduino,python,cpp,bash&theme=dark" alt="Languages" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/SVG-FFB13B?style=for-the-badge&logo=svg&logoColor=black" alt="SVG" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 </p>
-<sub>C & Arduino · Python (basics) · C++ (learning soon) · Bash</sub>
 
 **Systems & homelab**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=apple,linux,debian,ubuntu,docker,git,github&theme=dark" alt="Systems" />
-</p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
@@ -53,30 +51,27 @@
   <img src="https://img.shields.io/badge/OpenMediaVault-5DACDF?style=for-the-badge&logo=openmediavault&logoColor=white" alt="OpenMediaVault" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Pi--hole-96060C?style=for-the-badge&logo=pihole&logoColor=white" alt="Pi-hole" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
 </p>
 
-**Electronics, design & 3D printing**
+**Tools**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/Fusion-F5A623?style=for-the-badge&logo=autodesk&logoColor=white" alt="Autodesk Fusion" />
   <img src="https://img.shields.io/badge/Adobe_CC-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white" alt="Adobe CC" />
-</p>
-
-**Privacy & security**
-
-<p align="left">
+  <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" alt="Adobe Lightroom" />
   <img src="https://img.shields.io/badge/GnuPG-0093DD?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="GnuPG" />
   <img src="https://img.shields.io/badge/YubiKey-84BD00?style=for-the-badge&logo=yubico&logoColor=white" alt="YubiKey" />
   <img src="https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white" alt="Matrix" />
   <img src="https://img.shields.io/badge/Tor-7D4698?style=for-the-badge&logo=torproject&logoColor=white" alt="Tor" />
-</p>
-
-**AI**
-
-<p align="left">
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/Processing-006699?style=for-the-badge&logo=processingfoundation&logoColor=white" alt="Processing" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
 </p>
 
 ---
@@ -102,9 +97,9 @@
   <img src="https://img.shields.io/badge/Internet_Archive-666666?style=for-the-badge&logo=internetarchive&logoColor=white" alt="Internet Archive" />
 </p>
 
-- 🗺️ **OpenStreetMap**: mapping on mobile with GoMap! and on desktop with Overpass turbo
+- 🗺️ **OpenStreetMap**: mapping on mobile with GoMap! and on desktop with Strava HeatMap plugin on iD editor
 - 📖 **Wikipedia**: editing Polish Wikipedia and sister projects (Commons, Wikivoyage, Wikisource)
-- 🎵 **MusicBrainz**: tagging and adding releases while archiving my lossless (FLAC) music collection
+- 🎵 **MusicBrainz**: tagging my own music collection on NAS and contributing to the database
 - 🏛️ **Internet Archive**: helping preserve websites, media and digital history
 - 🐛 Regularly submitting bug reports, UI/UX suggestions, pull requests and **Polish localizations**
 
@@ -130,20 +125,6 @@
 | 🎮 Games | [**OpenTTD**](https://github.com/OpenTTD/OpenTTD) | Open-source transport simulation game |
 | 🎮 Games | [**RetroPie**](https://github.com/RetroPie/RetroPie-Setup) | Turns a Raspberry Pi or PC into a retro gaming console |
 
----
-
-## 🏆 Achievements
-
-- 🧭 **2,600+ geocaches found**
-- 🚴 **~2,400 km** cycled
-- 🗺️ **~200 edits** on OpenStreetMap
-- 📖 Next goal: earning the **Editor (redaktor)** flag on Polish Wikipedia
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Szpieg0&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
-</div>
-
----
 
 ## 📊 GitHub stats
 
@@ -174,15 +155,8 @@
 
 - 🧭 **Geocaching**: very active finder, and I hide my own caches with 3D-printed camouflage
 - 🚴 **Cycling**: riding around Warsaw on my Trek, tracked with a **Garmin Edge Explore 2** and synced to **Strava**
-- 🎸 **Music**: mostly **Pink Floyd** (David Gilmour and Roger Waters solo too), plus **U2**. I keep a lossless collection on my home server and spin **vinyl** on a vintage hi-fi
-- 📚 **E-readers**: tinkering with Kindles running KOReader
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Geocaching-00874D?style=for-the-badge&logo=geocaching&logoColor=white" alt="Geocaching" />
-  <img src="https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white" alt="Strava" />
-  <img src="https://img.shields.io/badge/Garmin-007CC3?style=for-the-badge&logo=garmin&logoColor=white" alt="Garmin" />
-</p>
-
+- 🎸 **Music**: mostly **Pink Floyd** (David Gilmour solo too), **The Beatles**, **U2**, and more. I keep a lossless collection on my home server and spin **vinyl**.
+- 📚 **E-readers**: reading on Kindle running KOReader
 ---
 
 ## 🔐 My public PGP key
