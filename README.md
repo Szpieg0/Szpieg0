@@ -73,6 +73,7 @@
 </p>
 
 ---
+<img width="526" height="184" alt="image" src="https://github.com/user-attachments/assets/419e5979-f014-4c92-bd2f-ff62582fb621" />
 
 ## 🚧 What I'm working on
 
