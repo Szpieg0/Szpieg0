@@ -5,9 +5,7 @@
 <p>
   <img src="https://img.shields.io/badge/📍_Warsaw,_Poland-1a1b27?style=flat-square" alt="Warsaw, Poland" />
 
-
 </div>
-
 
 ## 🙋‍♂️ About me
 
@@ -125,7 +123,6 @@
 | 🎮 Games | [**OpenTTD**](https://github.com/OpenTTD/OpenTTD) | Open-source transport simulation game |
 | 🎮 Games | [**RetroPie**](https://github.com/RetroPie/RetroPie-Setup) | Turns a Raspberry Pi or PC into a retro gaming console |
 
-
 ## 📊 GitHub stats
 
 <div align="center">
@@ -138,14 +135,10 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Szpieg0&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
-<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Szpieg0/Szpieg0/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Szpieg0/Szpieg0/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Szpieg0/Szpieg0/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Szpieg0/Szpieg0/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Szpieg0/Szpieg0/output/github-contribution-grid-snake.svg?v=2" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Szpieg0/Szpieg0/output/github-contribution-grid-snake-dark.svg?v=2" />
   </picture>
 </div>
 
