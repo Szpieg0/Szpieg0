@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=50&lines=Dominik+Powirski" alt="Dominik Powirski — Szpieg0" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=000000&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=50&lines=Dominik+Powirski" alt="Dominik Powirski — Szpieg0" />
 
 <p>
   <img src="https://img.shields.io/badge/📍_Warsaw,_Poland-1a1b27?style=flat-square" alt="Warsaw, Poland" />
