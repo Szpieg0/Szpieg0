@@ -123,6 +123,7 @@
 | 🧭 Geocaching | [**GC Wizard**](https://github.com/GCWizard/GCWizard) | Toolbox for solving mystery caches |
 | 🎮 Games | [**OpenTTD**](https://github.com/OpenTTD/OpenTTD) | Open-source transport simulation game |
 | 🎮 Games | [**RetroPie**](https://github.com/RetroPie/RetroPie-Setup) | Turns a Raspberry Pi or PC into a retro gaming console |
+| 🎵 Music | [**MusicBrainz Picard**](https://github.com/metabrainz/picard) | Cross-platform music tagger that identifies and organizes audio files using MusicBrainz |
 
 ## 📊 GitHub stats
 
