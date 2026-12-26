@@ -81,7 +81,7 @@
 |:--|:--|:--|:--:|
 | [**Tabor**](https://github.com/TheFilipcom4607/tabor) | iPhone app for spotting Warsaw's buses and trams, like a Pokédex | Co-creator (with Claude) | 🟢 Active |
 | [**FlacCompagnon**](https://github.com/craft-and-code/FlacCompagnon) | Rust-powered audio toolkit: lossless authenticity checks, metadata, playback and conversion | Co-creator (with Claude) | 🟢 Active |
-| [**Process Pond**](https://github.com/Pepe-PL/ProcessPond) | An aquarium for your Windows desktop where every fish is a running program | Co-creator | 🟢 Active |
+| [**Process Pond**](https://github.com/Pepe-PL/ProcessPond) | An aquarium for your Windows or MacOS desktop where every fish is a running program | Co-creator | 🟢 Active |
 | [**Cachly**](https://github.com/cachly/issues-tracker) | Geocaching app for iOS | Beta tester, bug reports & feature ideas | 🧪 Testing |
 | [**qRemote**](https://github.com/taylorcox75/qRemote) | iOS remote for qBittorrent | Beta tester | 🧪 Testing |
 
